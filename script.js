@@ -17,6 +17,11 @@ const translations = {
     'hero.title':    'Étudiant BUT Réseaux & Télécommunications',
     'hero.school':   'IUT de Colmar - 2e année',
     'skip.link':     'Aller au contenu',
+    'popup.tag':     'SAÉ 3.02',
+    'popup.text':    'Fiche compétences du projet Les_Nameks',
+    'popup.cta':     'Ouvrir →',
+    'popup.close':   'Masquer ce raccourci',
+    'popup.aria':    'Accès rapide à la fiche SAÉ 3.02',
     'filter.reset':  'Afficher tous les projets',
     'filter.label':  'Projets liés à la compétence',
     'hero.tagline':  'Je suis passionné par les réseaux et les systèmes embarqués. J\'aime comprendre comment les choses fonctionnent et les configurer moi-même.',
@@ -202,6 +207,11 @@ const translations = {
     'hero.title':    'Networks & Telecommunications Student',
     'hero.school':   'IUT de Colmar - 2nd year',
     'skip.link':     'Skip to content',
+    'popup.tag':     'SAÉ 3.02',
+    'popup.text':    'Skills sheet for the Les_Nameks project',
+    'popup.cta':     'Open →',
+    'popup.close':   'Hide this shortcut',
+    'popup.aria':    'Quick access to the SAÉ 3.02 sheet',
     'filter.reset':  'Show all projects',
     'filter.label':  'Projects linked to skill',
     'hero.tagline':  'I\'m passionate about networking and embedded systems. I like to understand how things work and set them up myself.',
@@ -750,6 +760,10 @@ function applyTranslations(lang) {
     const key = el.dataset.i18n;
     const value = t[key];
     if (value !== undefined) el.innerHTML = value;
+  });
+  document.querySelectorAll('[data-i18n-aria]').forEach(el => {
+    const value = t[el.dataset.i18nAria];
+    if (value !== undefined) el.setAttribute('aria-label', value);
   });
   document.querySelectorAll('[data-project] .card-detail-btn').forEach(btn => {
     const projectKey = btn.closest('[data-project]')?.dataset.project;
@@ -1998,6 +2012,10 @@ function openModal(projectKey, trigger = null) {
 function closeModal() {
   modalOverlay.classList.remove('open');
   document.body.style.overflow = '';
+  // Lien direct #sae302 : on retire l'ancre pour qu'un nouveau clic sur le lien rouvre la fiche
+  if (location.hash === '#sae302') {
+    history.replaceState(null, '', location.pathname + location.search);
+  }
   if (lastModalTrigger && typeof lastModalTrigger.focus === 'function') {
     lastModalTrigger.focus();
   }
@@ -2025,6 +2043,30 @@ function trapModalFocus(e) {
     first.focus();
   }
 }
+
+/* -- Accès rapide SAÉ 3.02 : popup en haut du site + lien direct index.html#sae302 -- */
+(function () {
+  const popup = document.getElementById('sae-popup');
+  const openBtn = document.getElementById('sae-popup-open');
+  const closeBtn = document.getElementById('sae-popup-close');
+  if (!popup || !openBtn || !closeBtn) return;
+
+  try {
+    if (sessionStorage.getItem('saePopupHidden') === '1') popup.hidden = true;
+  } catch { /* stockage indisponible : le popup reste affiché */ }
+
+  openBtn.addEventListener('click', () => openModal('sae302', openBtn));
+  closeBtn.addEventListener('click', () => {
+    popup.hidden = true;
+    try { sessionStorage.setItem('saePopupHidden', '1'); } catch { /* ignoré */ }
+  });
+
+  const openFromHash = () => {
+    if (location.hash === '#sae302') openModal('sae302');
+  };
+  window.addEventListener('hashchange', openFromHash);
+  openFromHash();
+})();
 
 /* -- Navigation entre les fiches compétences dans la modale -- */
 document.getElementById('modal-sheets').addEventListener('click', e => {

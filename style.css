@@ -2109,3 +2109,136 @@ img { display: block; max-width: 100%; }
 }
 
 .comp-sheet:focus:not(:focus-visible) { outline: none; }
+
+/* ===== ACCÈS RAPIDE SAÉ 3.02 (popup flottant sous la navbar) ===== */
+.sae-popup {
+  position: fixed;
+  top: calc(var(--nav-height) + 12px);
+  left: 1rem;
+  right: 1rem;
+  margin-inline: auto;
+  width: fit-content;
+  z-index: 999; /* sous la navbar (1000) et la modale (3000) */
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  max-width: 760px;
+  padding: 0.3rem 0.3rem 0.3rem 0.9rem;
+  background: rgba(22, 22, 22, 0.94);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--clr-orange);
+  border-radius: 100px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5), 0 0 24px var(--clr-orange-glow);
+  animation: sae-popup-in 0.45s ease-out both;
+}
+
+.sae-popup[hidden] { display: none !important; }
+
+@keyframes sae-popup-in {
+  from { opacity: 0; transform: translateY(-12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.sae-popup-dot {
+  flex: 0 0 auto;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--clr-orange);
+  box-shadow: 0 0 0 0 var(--clr-orange-glow);
+  animation: sae-popup-pulse 1.8s ease-out infinite;
+}
+
+@keyframes sae-popup-pulse {
+  0%   { box-shadow: 0 0 0 0 rgba(255, 107, 53, 0.6); }
+  100% { box-shadow: 0 0 0 10px rgba(255, 107, 53, 0); }
+}
+
+.sae-popup-main {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  min-height: 40px;
+  min-width: 0;
+  padding: 0 0.6rem 0 0.25rem;
+  font-family: var(--font-main);
+  color: var(--clr-text);
+  background: transparent;
+  border: 0;
+  border-radius: 100px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.sae-popup-tag {
+  flex: 0 0 auto;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #fff;
+  background: var(--clr-orange);
+  border-radius: 100px;
+  padding: 3px 10px;
+}
+
+.sae-popup-text {
+  font-size: 0.84rem;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.sae-popup-cta {
+  flex: 0 0 auto;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--clr-orange);
+  transition: transform 0.2s;
+}
+
+.sae-popup-main:hover .sae-popup-cta,
+.sae-popup-main:focus-visible .sae-popup-cta { transform: translateX(3px); }
+
+.sae-popup-main:hover .sae-popup-text { color: #fff; }
+
+.sae-popup-main:focus-visible,
+.sae-popup-close:focus-visible {
+  outline: 2px solid var(--clr-orange-light);
+  outline-offset: 2px;
+}
+
+.sae-popup-close {
+  flex: 0 0 auto;
+  width: 34px;
+  height: 34px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  color: var(--clr-text-muted);
+  background: var(--clr-surface);
+  border: 1px solid var(--clr-border);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.sae-popup-close:hover { color: var(--clr-orange); border-color: var(--clr-orange); }
+
+/* Tablette/mobile : le hero est centré en haut, on lui laisse la place du popup */
+@media (max-width: 900px) {
+  body:has(.sae-popup:not([hidden])) .hero-section {
+    padding-top: calc(var(--nav-height) + 5.5rem);
+  }
+}
+
+/* Mobile : le texte long disparaît, on garde le badge + « Ouvrir » */
+@media (max-width: 520px) {
+  .sae-popup-text { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sae-popup, .sae-popup-dot { animation: none; }
+}
