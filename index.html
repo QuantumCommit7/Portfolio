@@ -12,6 +12,8 @@
 </head>
 <body>
 
+  <a href="#contenu" class="skip-link" data-i18n="skip.link">Aller au contenu</a>
+
   <!-- ===== NAVBAR ===== -->
   <header id="navbar">
     <nav class="nav-container">
@@ -35,7 +37,7 @@
     </nav>
   </header>
 
-  <main>
+  <main id="contenu">
 
     <!-- ===== ACCUEIL ===== -->
     <section id="accueil" class="section hero-section">
@@ -43,7 +45,7 @@
         <p class="hero-greeting" data-i18n="hero.greeting">Bonjour, je suis</p>
         <h1 class="hero-name">Nathan Schneider Fetique</h1>
         <h2 class="hero-title" data-i18n="hero.title">Étudiant BUT Réseaux &amp; Télécommunications</h2>
-        <p class="hero-school" data-i18n="hero.school">IUT de Colmar - 1ère année</p>
+        <p class="hero-school" data-i18n="hero.school">IUT de Colmar - 2e année</p>
         <p class="hero-tagline" data-i18n="hero.tagline">
           Je suis passionné par les réseaux et les systèmes embarqués.
           J'aime comprendre comment les choses fonctionnent et les configurer moi-même.
@@ -279,6 +281,11 @@
         <p class="section-subtitle" data-i18n="projects.subtitle">
           Projets réalisés en formation
         </p>
+      </div>
+
+      <div class="skill-filter-bar" id="skill-filter-bar" hidden>
+        <span id="skill-filter-label" aria-live="polite"></span>
+        <button type="button" id="skill-filter-reset" data-i18n="filter.reset">Afficher tous les projets</button>
       </div>
 
       <!-- Semestre 1 -->
@@ -530,7 +537,7 @@
 
       <div class="contact-cards fade-in">
 
-        <a href="https://www.linkedin.com/in/nathan-schneider-fetique-17a2b13b2" target="_blank" rel="noopener noreferrer" class="contact-card" aria-label="LinkedIn" title="Mettre à jour l'URL LinkedIn dans index.html">
+        <a href="https://www.linkedin.com/in/nathan-schneider-fetique-17a2b13b2" target="_blank" rel="noopener noreferrer" class="contact-card" aria-label="LinkedIn">
           <div class="contact-icon contact-icon--linkedin">
             <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
           </div>
@@ -577,7 +584,8 @@
         </div>
         <div class="modal-body">
           <div class="modal-images" id="modal-images"></div>
-          <div class="modal-info">
+          <div class="modal-sheets" id="modal-sheets" hidden></div>
+          <div class="modal-info" id="modal-info">
             <div class="modal-section">
               <h3 id="modal-label-context"></h3>
               <p id="modal-context"></p>

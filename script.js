@@ -15,7 +15,10 @@ const translations = {
 
     'hero.greeting': 'Bonjour, je suis',
     'hero.title':    'Étudiant BUT Réseaux & Télécommunications',
-    'hero.school':   'IUT de Colmar - 1ère année',
+    'hero.school':   'IUT de Colmar - 2e année',
+    'skip.link':     'Aller au contenu',
+    'filter.reset':  'Afficher tous les projets',
+    'filter.label':  'Projets liés à la compétence',
     'hero.tagline':  'Je suis passionné par les réseaux et les systèmes embarqués. J\'aime comprendre comment les choses fonctionnent et les configurer moi-même.',
     'hero.evolution': 'Ce portfolio est en d\u00e9veloppement constant tout au long de ma carri\u00e8re en BUT. Il \u00e9voluera au fur et \u00e0 mesure de mes projets, comp\u00e9tences et exp\u00e9riences.',
     'hero.cta.projects': 'Voir mes projets',
@@ -49,7 +52,7 @@ const translations = {
 
     'card.status.completed': 'Complété',
     'card.status.highlight': 'Projet phare',
-    'card.status.soon': 'Coming soon',
+    'card.status.soon': 'Bientôt disponible',
     'card.tag.network':      'Réseau',
     'card.tag.system':       'Système',
 
@@ -81,13 +84,13 @@ const translations = {
 
     'project.final.tag': 'Projet 2.04',
     'project.final.title': 'Projet final',
-    'project.final.desc': 'Coming soon',
+    'project.final.desc': 'Bientôt disponible',
     'year.second': 'Deuxième année',
-    'project.sae302.tag': 'SAE 3.02',
-    'project.sae302.title': 'SAE 3.02 — Développer des applications communicantes',
-    'project.sae302.desc': 'Simulateur de trafic routier développé en Python par l’équipe Les_Nameks : graphe pondéré, itinéraires calculés par Dijkstra et circulation avec feux.',
-    'project.sae302.reflect': '💡 Projet de groupe réunissant algorithmique, interface graphique et communication entre Windows et un serveur Debian.',
-    'project.sae302.status': 'Développement terminé',
+    'project.sae302.tag': 'SAÉ 3.02',
+    'project.sae302.title': 'Développer des applications communicantes',
+    'project.sae302.desc': 'Simulateur de trafic routier en Python/PyQt6 réalisé en binôme (Les_Nameks) : graphe pondéré, itinéraires calculés par Dijkstra, feux et véhicules prioritaires, statistiques envoyées par TCP à un serveur Debian qui les enregistre dans MariaDB.',
+    'project.sae302.reflect': '💡 J\'ai codé la classe Graphes, l\'algorithme de Dijkstra, les véhicules et la partie client/serveur. La fiche détaille, compétence par compétence, ce que j\'ai fait, ce que l\'IA a fait, et les preuves.',
+    'project.sae302.status': 'Rendu le 15/11/2026',
 
 
     'sae101.reflect':  '💡 J\'ai vraiment découvert comment les malwares fonctionnent et j\'ai appris à expliquer des trucs techniques de façon simple pour que tout le monde comprenne.',
@@ -104,7 +107,7 @@ const translations = {
 
     'skills.tag':      'Expertise',
     'skills.title':    'Compétences',
-    'skills.subtitle': 'Compétences du tronc commun, adaptées au niveau BUT 1',
+    'skills.subtitle': 'Compétences du tronc commun : niveau 1 en BUT 1, niveau 2 en cours en BUT 2 (SAÉ 3.02)',
     'skills.coef.note': 'Les coefficients affichés correspondent à cette année de formation et peuvent changer d\'une année à l\'autre.',
     'skills.detail.btn': 'Détail compétence',
     'skills.projects.btn': 'Voir les projets associés',
@@ -122,7 +125,7 @@ const translations = {
     'skills.ue22.ac1': 'Mesurer, analyser et commenter des signaux.',
     'skills.ue22.ac2': 'Caractériser des systèmes de transmission élémentaires.',
     'skills.ue22.ac3': 'Adapter son discours à un interlocuteur technique ou non technique.',
-    'skills.ue22.projects': 'Projets associés à cette compétence 1.03 et 2.02',
+    'skills.ue22.projects': 'Projets associés à cette compétence 1.03, 2.02 et 3.02',
     'skills.ue23':     'C3 - Programmer',
     'skills.ue23.sub': 'Créer des outils et applications pour les R&T',
     'skills.ue23.ac1': 'Lire, exécuter, corriger et modifier un programme.',
@@ -173,15 +176,16 @@ const translations = {
     'evidence.saegns3.c1': 'Construction d\'une infrastructure complète avec VLAN, routage, services réseau, ACL et port-security.',
     'evidence.sae202.c2': 'Caractérisation d\'un système communicant avec ESP32, flux audio, WiFi, registres du VS1053 et pilotage MQTT.',
     'evidence.sae203.c3': 'Modélisation SQL, développement Django, débogage Python, API et tests dans une application métier.',
-    'evidence.sae302.c1': 'Communication TCP entre Windows et un serveur Debian, qui enregistre les statistiques dans MariaDB.',
-    'evidence.sae302.c3': 'Programmation Python avec PyQt6, modélisation en graphe, itinéraires calculés par Dijkstra et simulation temporisée.',
+    'evidence.sae302.c1': 'AC21.06 : travail en binôme sur un dépôt Git que j\'ai créé et géré, avec répartition des tâches et intégration du travail de mon binôme.',
+    'evidence.sae302.c2': 'AC22.05 : confrontation du résultat au cahier des charges MoSCoW et analyse des écarts de conformité.',
+    'evidence.sae302.c3': 'AC23.02 à AC23.05 : application PyQt6 conforme au cahier des charges, client/serveur TCP, installation de MariaDB et accès aux données.',
 
     'contact.tag':    'Restons en contact',
     'contact.title':  'Me contacter',
     'contact.subtitle': 'Ouvert aux opportunités de stage et aux collaborations',
     'contact.linkedin.handle': 'Nathan Schneider Fetique',
     'contact.github.handle':   '@QuantumCommit7',
-    'contact.note':   'Hésitez pas à me contacter si vous avez une opportunité de stage ou envie de collaborer sur un projet.',
+    'contact.note':   'N\'hésitez pas à me contacter si vous avez une opportunité de stage ou envie de collaborer sur un projet.',
 
     'footer.text': '© 2026 Nathan Schneider Fetique - BUT Réseaux & Télécommunications, IUT de Colmar',
   },
@@ -196,7 +200,10 @@ const translations = {
 
     'hero.greeting': 'Hi, I\'m',
     'hero.title':    'Networks & Telecommunications Student',
-    'hero.school':   'IUT de Colmar - 1st year',
+    'hero.school':   'IUT de Colmar - 2nd year',
+    'skip.link':     'Skip to content',
+    'filter.reset':  'Show all projects',
+    'filter.label':  'Projects linked to skill',
     'hero.tagline':  'I\'m passionate about networking and embedded systems. I like to understand how things work and set them up myself.',
     'hero.evolution': 'This portfolio is under constant development throughout my BUT studies. It will keep improving as I add new projects, skills and experiences.',
     'hero.cta.projects': 'View my projects',
@@ -264,11 +271,11 @@ const translations = {
     'project.final.title': 'Final project',
     'project.final.desc': 'Coming soon',
     'year.second': 'Second year',
-    'project.sae302.tag': 'SAE 3.02',
-    'project.sae302.title': 'SAE 3.02 — Developing Networked Applications',
-    'project.sae302.desc': 'A Python road-traffic simulator built by the Les_Nameks team, with a weighted graph, Dijkstra routes and traffic-light simulation.',
-    'project.sae302.reflect': '💡 A group project bringing together algorithms, a graphical interface and communication between Windows and a Debian server.',
-    'project.sae302.status': 'Development complete',
+    'project.sae302.tag': 'SAÉ 3.02',
+    'project.sae302.title': 'Developing networked applications',
+    'project.sae302.desc': 'A Python/PyQt6 road-traffic simulator built in a pair (Les_Nameks): weighted graph, Dijkstra routes, traffic lights and priority vehicles, with statistics sent over TCP to a Debian server that stores them in MariaDB.',
+    'project.sae302.reflect': '💡 I wrote the Graphes class, the Dijkstra algorithm, the vehicles and the client/server part. The sheet details, skill by skill, what I did, what AI did, and the evidence.',
+    'project.sae302.status': 'Submitted 15/11/2026',
 
 
     'sae101.reflect':  '💡 I really got to understand how malware works and learned to explain technical stuff in a simple way so anyone can get it.',
@@ -285,7 +292,7 @@ const translations = {
 
     'skills.tag':      'Expertise',
     'skills.title':    'Skills',
-    'skills.subtitle': 'Core curriculum competences, adapted to my first-year BUT level',
+    'skills.subtitle': 'Core curriculum skills: level 1 in year 1, level 2 in progress in year 2 (SAÉ 3.02)',
     'skills.coef.note': 'The displayed coefficients correspond to this academic year and may change from one year to another.',
     'skills.detail.btn': 'Skill details',
     'skills.projects.btn': 'View related projects',
@@ -303,7 +310,7 @@ const translations = {
     'skills.ue22.ac1': 'Measure, analyse and comment on signals.',
     'skills.ue22.ac2': 'Characterise elementary transmission systems.',
     'skills.ue22.ac3': 'Adapt my communication to technical and non-technical audiences.',
-    'skills.ue22.projects': 'Related projects 1.03 and 2.02',
+    'skills.ue22.projects': 'Related projects 1.03, 2.02 and 3.02',
     'skills.ue23':     'C3 - Program',
     'skills.ue23.sub': 'Create tools and applications for RT',
     'skills.ue23.ac1': 'Read, run, correct and modify a program.',
@@ -354,8 +361,9 @@ const translations = {
     'evidence.saegns3.c1': 'Building a full infrastructure with VLANs, routing, network services, ACLs and port-security.',
     'evidence.sae202.c2': 'Characterising a communicating system with ESP32, audio streams, WiFi, VS1053 registers and MQTT control.',
     'evidence.sae203.c3': 'SQL modelling, Django development, Python debugging, API work and tests in a business application.',
-    'evidence.sae302.c1': 'TCP communication between Windows and a Debian server, which stores the statistics in MariaDB.',
-    'evidence.sae302.c3': 'Python programming with PyQt6, graph modelling, Dijkstra route calculation and timer-driven simulation.',
+    'evidence.sae302.c1': 'AC21.06: pair work on a Git repository I created and managed, with task sharing and integration of my teammate\'s work.',
+    'evidence.sae302.c2': 'AC22.05: checking the result against the MoSCoW specification and analysing the compliance gaps.',
+    'evidence.sae302.c3': 'AC23.02 to AC23.05: PyQt6 application built from the specification, TCP client/server, MariaDB installation and data access.',
 
     'contact.tag':    'Let\'s connect',
     'contact.title':  'Get in touch',
@@ -519,8 +527,9 @@ const projectCardGroups = {
       descKey: 'project.sae302.desc',
       reflectKey: 'project.sae302.reflect',
       competences: [
-        { key: 'c1', evidenceKey: 'evidence.sae302.c1' },
         { key: 'c3', evidenceKey: 'evidence.sae302.c3' },
+        { key: 'c1', evidenceKey: 'evidence.sae302.c1' },
+        { key: 'c2', evidenceKey: 'evidence.sae302.c2' },
       ],
       badges: [
         { label: 'Python', color: 'blue' },
@@ -535,7 +544,7 @@ const projectCardGroups = {
 
 const skillProjectMap = {
   c1: ['sae101', 'sae102', 'saegns3', 'sae302'],
-  c2: ['sae103', 'sae202'],
+  c2: ['sae103', 'sae202', 'sae302'],
   c3: ['sae104', 'sae105', 'sae203', 'sae302'],
 };
 
@@ -557,6 +566,8 @@ const documentLabels = {
   'Doc/SAE%202.01/sujet-SAE2.01.pdf': { fr: 'Sujet du projet 2.01.pdf', en: 'Project 2.01 brief.pdf' },
   'Doc/SAE%202.03/Gantt_SAE203_v8%281%29.xlsx': { fr: 'Diagramme de Gantt du projet.xlsx', en: 'Project Gantt chart.xlsx' },
   'Doc/SAE%202.03/Fiche_Procedure_SAE203.docx': { fr: 'Procédure de déploiement du projet.docx', en: 'Project deployment procedure.docx' },
+  'Doc/Les_Nameks/SAE302_Bilan_projet.pdf': { fr: 'Bilan de projet SAÉ 3.02 (cahier des charges MoSCoW, organisation, planning).pdf', en: 'SAÉ 3.02 project review (MoSCoW specification, organisation, schedule).pdf' },
+  'Doc/Les_Nameks/SAE302_IAGraphie.pdf': { fr: 'IAGraphie : déclaration d\'usage de l\'IA.pdf', en: 'IAGraphie: AI usage statement.pdf' },
 };
 
 function escapeHTML(value) {
@@ -651,8 +662,29 @@ function getProjectConfig(projectKey) {
     .find(project => project.key === projectKey);
 }
 
+let activeSkillFilter = null;
+
+function updateSkillFilterBar() {
+  const bar = document.getElementById('skill-filter-bar');
+  const label = document.getElementById('skill-filter-label');
+  if (!bar || !label) return;
+  bar.hidden = !activeSkillFilter;
+  if (!activeSkillFilter) return;
+  const prefix = translations[currentLang]['filter.label'] || translations.fr['filter.label'];
+  label.textContent = `${prefix} ${getSkillTitle(activeSkillFilter)}`;
+}
+
+function clearSkillFilter() {
+  activeSkillFilter = null;
+  document.querySelectorAll('.project-card').forEach(card => {
+    card.classList.remove('is-skill-match', 'is-skill-dimmed');
+  });
+  updateSkillFilterBar();
+}
+
 function showSkillProjects(skillKey) {
   const projectKeys = skillProjectMap[skillKey] || [];
+  activeSkillFilter = skillKey;
 
   document.querySelectorAll('[data-semester-block]').forEach(block => {
     block.classList.remove('is-collapsed');
@@ -665,6 +697,7 @@ function showSkillProjects(skillKey) {
     card.classList.toggle('is-skill-match', isMatch);
     card.classList.toggle('is-skill-dimmed', projectKeys.length > 0 && !isMatch);
   });
+  updateSkillFilterBar();
 
   const projectsSection = document.getElementById('projets');
   projectsSection?.scrollIntoView({
@@ -688,6 +721,7 @@ function bindSkillProjectButtons() {
     btn.dataset.skillProjectsBound = 'true';
     btn.addEventListener('click', () => showSkillProjects(btn.dataset.skillProjects));
   });
+  document.getElementById('skill-filter-reset')?.addEventListener('click', clearSkillFilter);
 }
 
 function renderProjectCards() {
@@ -727,6 +761,7 @@ function applyTranslations(lang) {
   });
   document.documentElement.setAttribute('lang', lang);
   updateSemesterToggleLabels();
+  updateSkillFilterBar();
 }
 
 function toggleLanguage() {
@@ -877,6 +912,471 @@ handleNavbarScroll();
    MODAL PROJETS
    ============================================= */
 
+/* =============================================
+   SAÉ 3.02 — FICHES COMPÉTENCES (e-portfolio)
+   Matrice imposée : 1. Contexte · 2. AC ciblés · 3. Réflexion · 4. Traces
+   AC cités textuellement depuis le PN BUT R&T 2022 (annexe 22),
+   fiche « SAÉ 3.02 : Développer des applications communicantes ».
+   ============================================= */
+const SAE302_REPO = 'https://github.com/QuantumCommit7/Les_Nameks';
+const SAE302_COMMITS = {
+  '817bae6': '817bae65616c5f3292cf6f3ef232ea569c5eb4d8',
+  '2163d60': '2163d60b320dab495b38e758b78eecb821566d6c',
+  'a23e481': 'a23e481713133c66333dc989695838f42a08db49',
+  '65cb2d1': '65cb2d176c5eb88b6d754a58b434591b6fa20c24',
+  'fe41c01': 'fe41c0151bd7835ba609fb784cff48782da0bf26',
+  'd7f4c0d': 'd7f4c0d6d30cb63668750f94068393d2fe085d8f',
+  '1a3d618': '1a3d618a60fdfad5a54422cbfdb0a5e312f9c183',
+  '92f2000': '92f2000333eb17970362d4650a87cb165bee883f',
+  'b9c50cc': 'b9c50cc337d9c11c9d2970933c7069d064354848',
+  'e87a0f6': 'e87a0f6faf0190b0bba6a4c9952a90c050396129',
+  'aa5133a': 'aa5133a0c8821bede22763ce8d54c00ae06964e4',
+  'ba6da13': 'ba6da13679ac52fe62a19749221b0cccd4573830',
+};
+
+function sae302Link(href, label) {
+  return `<a href="${href}" target="_blank" rel="noopener noreferrer">${label}</a>`;
+}
+
+function sae302Commit(sha) {
+  return sae302Link(`${SAE302_REPO}/commit/${SAE302_COMMITS[sha]}`, `<code>${sha}</code>`);
+}
+
+function sae302File(sha, path) {
+  return sae302Link(`${SAE302_REPO}/blob/${SAE302_COMMITS[sha]}/${path}`, `<code>${path}</code>`);
+}
+
+const SAE302_DOCS = {
+  bilan: 'Doc/Les_Nameks/SAE302_Bilan_projet.pdf',
+  ia: 'Doc/Les_Nameks/SAE302_IAGraphie.pdf',
+};
+
+/* Extraits copiés tels quels depuis mes commits (avant la phase assistée par IA). */
+const SAE302_CODE = {
+  dijkstra: `def dijkstra(graph, start, stop):
+    """
+    Fonction basée sur l'algorithme de dijkstra. Il va permettre de
+    trouver le chemin le plus court dans un graphe pondéré d'un point A
+    à un point B.
+
+    Args:
+            graph: Objet de la class Graph.
+            start: noeud correspondant au point A
+            stop: noeud correspondant au point B
+
+    Returns:
+        renvoie la liste du parcours pour rejoindre le point A au point B le plus rapidement
+    """
+    if start not in graph.noeuds or stop not in graph.noeuds:
+        return f"les noeuds n'existent pas dans le graphe, créer les avant de débuter"
+    detail = {}
+    plus_proche = None
+    for elt in graph.noeuds:
+        if elt == start:
+            detail[elt] = {"distance" : 0, "precedent" : None, "traité" : False}
+        else:
+            detail[elt] = {"distance" : inf, "precedent" : None, "traité" : False}
+    while True:
+        plus_proche = None
+        for elt in detail:
+            if detail[elt]["traité"] == True:
+                pass
+            else:
+                if plus_proche == None:
+                    plus_proche = elt
+                if detail[elt]["distance"] <= detail[plus_proche]["distance"]:
+                    plus_proche = elt
+        if plus_proche is None:
+            break
+        detail[plus_proche]["traité"] = True
+
+        if plus_proche == stop:
+            break
+
+        for voisin in graph.aretes[plus_proche]:
+            distance = detail[plus_proche]["distance"] + graph.aretes[plus_proche][voisin]
+            if distance < detail[voisin]["distance"]:
+                detail[voisin]["distance"] = distance
+                detail[voisin]["precedent"] = plus_proche
+
+    if detail[stop]["distance"] == inf:
+        return f"aucun lien existant, connexion impossible"
+
+    chemin = []
+    actuel = stop
+    while actuel != start:
+        chemin.append(actuel)
+        actuel = detail[actuel]["precedent"]
+    chemin.append(actuel)
+    chemin.reverse()
+    return chemin`,
+  client: `ADRESSE_SERVEUR = "10.128.238.191"
+PORT = 5000
+MESSAGE = "Bonjour depuis Windows !"
+
+
+try:
+    # Le context manager ferme la socket, même si une erreur survient.
+    with socket.create_connection((ADRESSE_SERVEUR, PORT), timeout=5) as client:
+        client.sendall(MESSAGE.encode("utf-8"))
+        # Signale au serveur que tout le message a été envoyé.
+        client.shutdown(socket.SHUT_WR)
+
+    print("Message envoyé avec succès.")
+except OSError as erreur:
+    print(
+        f"Connexion impossible à {ADRESSE_SERVEUR}:{PORT}. "
+        f"Vérifiez que le serveur est lancé et que le port {PORT} est accessible. "
+        f"Détail : {erreur}"
+    )
+    sys.exit(1)`,
+  insert: `connexion_db = pymysql.connect(
+    host=configuration["DB_HOST"],
+    port=configuration["DB_PORT"],
+    user=configuration["DB_USER"],
+    password=configuration["DB_PASSWORD"],
+    database=configuration["DB_NAME"],
+    connect_timeout=5,
+    charset="utf8mb4",
+)
+
+with connexion_db.cursor() as curseur:
+    curseur.execute(
+        """INSERT INTO statistiques
+           (vehicules_actifs, vehicules_arrives, vehicules_prioritaires,
+            temps_moyen_trajet, vehicules_attente_feu, vehicules_bouchon)
+           VALUES (%s, %s, %s, %s, %s, %s)""",
+        (
+            donnees["vehicules_actifs"],
+            donnees["vehicules_arrives"],
+            donnees["vehicules_prioritaires"],
+            donnees["temps_moyen_trajet"],
+            donnees["vehicules_attente_feu"],
+            donnees["vehicules_bouchon"],
+        ),
+    )
+connexion_db.commit()`,
+};
+
+function buildSae302(lang) {
+  const fr = lang === 'fr';
+  const c = sae302Commit;
+  const docBilan = sae302Link(SAE302_DOCS.bilan, fr ? 'Bilan de projet (PDF)' : 'Project review (PDF)');
+  const docIa = sae302Link(SAE302_DOCS.ia, fr ? 'IAGraphie (PDF)' : 'IAGraphie (PDF)');
+
+  const figures = {
+    graphe: {
+      src: 'Doc/Les_Nameks/SAE302_graphe_de_test.png',
+      alt: fr
+        ? 'Fenêtre du simulateur de trafic : graphe de 26 carrefours, feux verts et rouges, véhicules en circulation et panneau de statistiques.'
+        : 'Traffic simulator window: 26-junction graph, green and red lights, moving vehicles and statistics panel.',
+      caption: fr
+        ? '<strong>Figure 1 — Recette de la simulation (capture du 8 novembre 2026).</strong> Graphe de test chargé en densité « Fort » : 26 carrefours (A à Z), routes pondérées, feux verts et rouges, 20 véhicules actifs. Le panneau « Statistiques » affiche les six mesures que l\'application envoie au serveur Debian.'
+        : '<strong>Figure 1 — Simulation acceptance test (screenshot of 8 November 2026).</strong> Test graph loaded at “Fort” (high) density: 26 junctions (A to Z), weighted roads, green and red lights, 20 active vehicles. The “Statistiques” panel shows the six measures the application sends to the Debian server.',
+    },
+    dijkstra: {
+      src: 'Doc/Les_Nameks/SAE302_trajet_Dijkstra.png',
+      narrow: true,
+      alt: fr
+        ? 'Zoom sur le graphe : le trajet du véhicule sélectionné est surligné en orange de B à Q en passant par G, F, L et P.'
+        : 'Zoom on the graph: the selected vehicle route is highlighted in orange from B to Q through G, F, L and P.',
+      caption: fr
+        ? '<strong>Figure 2 — Trajet calculé par Dijkstra pour le véhicule sélectionné, surligné en orange.</strong> Le chemin relie B à Q par G, F, L et P, pour un coût de 5 + 4 + 5 + 4 + 4 = 22. Les détours possibles (par A entre B et F, par M entre L et Q) coûtent plus cher : le résultat se vérifie à la main.'
+        : '<strong>Figure 2 — Route computed by Dijkstra for the selected vehicle, highlighted in orange.</strong> The path goes from B to Q through G, F, L and P, at a cost of 5 + 4 + 5 + 4 + 4 = 22. The possible detours (via A between B and F, via M between L and Q) cost more, so the result can be checked by hand.',
+    },
+  };
+
+  const code = {
+    dijkstra: {
+      code: SAE302_CODE.dijkstra,
+      caption: fr
+        ? `<strong>Extrait 1 — ${sae302File('fe41c01', 'application/dijkstra.py')}, commit ${c('fe41c01')} du 15/09/2026.</strong> Fonction et docstring écrites par moi, avant la phase assistée par l'IA. À chaque tour, on choisit le nœud non traité le plus proche du départ, on améliore la distance de ses voisins, puis on reconstruit le chemin en remontant les « précédents ».`
+        : `<strong>Excerpt 1 — ${sae302File('fe41c01', 'application/dijkstra.py')}, commit ${c('fe41c01')} of 15/09/2026.</strong> Function and docstring written by me, before the AI-assisted phase. Each round picks the closest unprocessed node, improves its neighbours’ distances, then the path is rebuilt by walking back through the “previous” nodes.`,
+    },
+    client: {
+      code: SAE302_CODE.client,
+      caption: fr
+        ? `<strong>Extrait 2 — ${sae302File('92f2000', 'reseau/client.py')}, commit ${c('92f2000')} du 12/10/2026.</strong> Première version de mon client TCP. <code>shutdown(SHUT_WR)</code> signale la fin du message au serveur ; je l'ai ensuite remplacé par un saut de ligne final pour pouvoir envoyer un relevé toutes les 5 secondes.`
+        : `<strong>Excerpt 2 — ${sae302File('92f2000', 'reseau/client.py')}, commit ${c('92f2000')} of 12/10/2026.</strong> First version of my TCP client. <code>shutdown(SHUT_WR)</code> tells the server the message is complete; I later replaced it with a trailing newline so a reading could be sent every 5 seconds.`,
+    },
+    insert: {
+      code: SAE302_CODE.insert,
+      caption: fr
+        ? `<strong>Extrait 3 — ${sae302File('e87a0f6', 'reseau/serveur.py')}, commit ${c('e87a0f6')} du 12/10/2026.</strong> Insertion d'un relevé dans MariaDB. Les <code>%s</code> sont remplacés par PyMySQL et jamais par concaténation de texte, ce qui protège de l'injection SQL.`
+        : `<strong>Excerpt 3 — ${sae302File('e87a0f6', 'reseau/serveur.py')}, commit ${c('e87a0f6')} of 12/10/2026.</strong> Inserting a reading into MariaDB. The <code>%s</code> placeholders are filled by PyMySQL, never by string concatenation, which protects against SQL injection.`,
+    },
+  };
+
+  const T = fr ? {
+    tag: 'SAÉ 3.02',
+    title: 'Développer des applications communicantes',
+    lead: 'SAÉ 3.02 de BUT 2 (semestre 3), menée avec la ressource R3.09 Programmation événementielle. En binôme avec Lommé Sichard (groupe Les_Nameks), nous avons développé un simulateur de trafic routier en Python/PyQt6 à partir d\'un cahier des charges de onze fonctionnalités classées selon la méthode MoSCoW. L\'application représente les routes par un graphe pondéré, calcule les itinéraires avec Dijkstra et anime véhicules, feux et véhicules prioritaires. Elle envoie toutes les 5 secondes six statistiques, en JSON sur TCP, à un serveur Python installé sur une VM Debian, qui les enregistre dans MariaDB. La fiche nationale de la SAÉ cible les trois compétences du tronc commun ; chacune est détaillée ci-dessous selon la même matrice.',
+    meta: [
+      ['Période', 'Du 9 septembre au 15 novembre 2026 (rendu)'],
+      ['Équipe', 'Binôme Les_Nameks : Nathan Schneider Fetique et Lommé Sichard'],
+      ['Mon rôle (planning)', 'Dépôt GitHub, graphe, algorithmes, interface graphique, tests, débogage et intégration'],
+      ['Dépôt Git (public)', sae302Link(SAE302_REPO, 'github.com/QuantumCommit7/Les_Nameks')],
+      ['Technologies', 'Python 3, PyQt6, sockets TCP, threads, JSON, MariaDB, PyMySQL, Debian, Git'],
+      ['Usage de l\'IA', `Déclaré dans l'${docIa} : fondations écrites par nous, phase finale largement assistée`],
+    ],
+    navLabel: 'Aller à une fiche compétence',
+    steps: ['Contexte de la compétence et situation professionnelle', 'Apprentissages critiques ciblés', 'Description réflexive de l\'activité', 'Traces et preuves vérifiables'],
+    why: 'Lien avec ma tâche :',
+    tracesTypes: { commit: 'Commit', code: 'Code', capture: 'Capture', doc: 'Document' },
+  } : {
+    tag: 'SAÉ 3.02',
+    title: 'Developing networked applications',
+    lead: 'Year-2 SAÉ 3.02 (semester 3), run alongside the R3.09 Event-driven programming module. Working in a pair with Lommé Sichard (team Les_Nameks), we built a Python/PyQt6 road-traffic simulator from a specification of eleven features prioritised with the MoSCoW method. The application models roads as a weighted graph, computes routes with Dijkstra and animates vehicles, traffic lights and priority vehicles. Every 5 seconds it sends six statistics, as JSON over TCP, to a Python server on a Debian VM, which stores them in MariaDB. The national SAÉ sheet targets the three core skills; each one is detailed below using the same matrix. Official learning outcomes (AC) are quoted in French, as written in the national programme.',
+    meta: [
+      ['Period', '9 September to 15 November 2026 (submission)'],
+      ['Team', 'Les_Nameks pair: Nathan Schneider Fetique and Lommé Sichard'],
+      ['My role (schedule)', 'GitHub repository, graph, algorithms, GUI, testing, debugging and integration'],
+      ['Git repository (public)', sae302Link(SAE302_REPO, 'github.com/QuantumCommit7/Les_Nameks')],
+      ['Technologies', 'Python 3, PyQt6, TCP sockets, threads, JSON, MariaDB, PyMySQL, Debian, Git'],
+      ['AI usage', `Declared in the ${docIa}: foundations written by us, final phase heavily assisted`],
+    ],
+    navLabel: 'Jump to a skill sheet',
+    steps: ['Skill context and professional situation', 'Targeted learning outcomes (AC)', 'Reflective account of the work', 'Verifiable traces and evidence'],
+    why: 'How my task fits:',
+    tracesTypes: { commit: 'Commit', code: 'Code', capture: 'Screenshot', doc: 'Document' },
+  };
+
+  const sheets = [
+    {
+      key: 'c3',
+      code: 'C3',
+      title: fr ? 'Créer des outils et applications informatiques pour les R&T' : 'Create IT tools and applications for networks & telecoms',
+      level: fr ? 'Niveau 2 : Développer une application R&T' : 'Level 2: Develop an R&T application',
+      context: fr
+        ? `<p>Situation : <strong>modélisation de l'architecture logicielle, puis développement d'une application client/serveur</strong> à partir d'un cahier des charges. Le cadre technique était fixé : une application Windows en Python, un serveur sur une VM Debian et une base MariaDB que seul le serveur interroge.</p>
+           <p>J'ai découpé l'application en modules indépendants : le modèle (<code>graphes.py</code>, <code>dijkstra.py</code>, <code>vehicule.py</code>) ne dépend pas de l'interface, et la partie réseau (<code>reseau/</code>) ne dépend d'aucun des deux. C'est l'organisation attendue d'un outil professionnel que l'on doit pouvoir faire évoluer et tester partie par partie.</p>`
+        : `<p>Situation: <strong>designing the software architecture, then developing a client/server application</strong> from a specification. The technical frame was fixed: a Windows application in Python, a server on a Debian VM, and a MariaDB database queried only by the server.</p>
+           <p>I split the application into independent modules: the model (<code>graphes.py</code>, <code>dijkstra.py</code>, <code>vehicule.py</code>) does not depend on the interface, and the network layer (<code>reseau/</code>) depends on neither. That is how a professional tool is organised so each part can evolve and be tested on its own.</p>`,
+      acs: [
+        {
+          code: 'AC23.02',
+          text: 'Développer une application à partir d\'un cahier des charges donné, pour le Web ou les périphériques mobiles',
+          en: 'Develop an application from a given specification, for the Web or mobile devices',
+          why: fr
+            ? 'L\'application réalise les quatre fonctionnalités « Must » du cahier des charges (graphe pondéré, Dijkstra, visualisation des trajets, véhicules d\'urgence), toutes notées « réalisées » dans le bilan. Nuance : c\'est une application de bureau PyQt6 et non une application Web ou mobile ; la fiche de la SAÉ admet « une interface graphique, une application mobile ou une interface Web ».'
+            : 'The application delivers the four “Must” features of the specification (weighted graph, Dijkstra, route display, emergency vehicles), all marked “done” in the project review. Caveat: it is a PyQt6 desktop application, not a Web or mobile one; the SAÉ sheet accepts “a graphical interface, a mobile application or a Web interface”.',
+        },
+        {
+          code: 'AC23.03',
+          text: 'Utiliser un protocole réseau pour programmer une application client/serveur',
+          en: 'Use a network protocol to program a client/server application',
+          why: fr
+            ? 'J\'ai programmé la liaison par sockets TCP sur le port 5000 : le client envoie un relevé JSON, le serveur accepte les connexions et traite chaque client dans son propre thread.'
+            : 'I programmed the TCP socket link on port 5000: the client sends a JSON reading, the server accepts connections and handles each client in its own thread.',
+        },
+        {
+          code: 'AC23.04',
+          text: 'Installer, administrer un système de gestion de données',
+          en: 'Install and administer a data management system',
+          why: fr
+            ? 'J\'ai écrit le script d\'installation de MariaDB sous Debian (<code>installer.sh</code>), le script SQL qui crée la base <code>simulation_trafic</code> et la table <code>statistiques</code>, et un test de connexion. Les identifiants sont lus dans un fichier <code>.env</code> qui n\'est jamais versionné.'
+            : 'I wrote the MariaDB install script for Debian (<code>installer.sh</code>), the SQL script that creates the <code>simulation_trafic</code> database and <code>statistiques</code> table, and a connection test. Credentials are read from a <code>.env</code> file that is never committed.',
+        },
+        {
+          code: 'AC23.05',
+          text: 'Accéder à un ensemble de données depuis une application et/ou un site web',
+          en: 'Access a data set from an application and/or a website',
+          why: fr
+            ? 'Le serveur insère les six mesures dans MariaDB via PyMySQL avec une requête paramétrée. L\'application Windows n\'accède jamais directement à la base : elle passe par le serveur, ce qui évite d\'ouvrir le port 3306 sur le réseau.'
+            : 'The server inserts the six measures into MariaDB through PyMySQL with a parameterised query. The Windows application never reaches the database directly: it goes through the server, so port 3306 never has to be opened on the network.',
+        },
+      ],
+      reflection: fr
+        ? `<p><strong>Ce que j'ai fait et ma démarche.</strong> J'ai avancé par couches, en validant chacune avant de passer à la suivante : la classe <code>Graphes</code> (13 septembre), puis Dijkstra (14 et 15 septembre), puis la classe <code>Vehicule</code> et une <strong>simulation en console</strong> sur un graphe de test (25 septembre). Ensuite seulement sont venus l'interface graphique, les feux (5 et 6 octobre), puis le réseau et la base de données (12 octobre). Tester le modèle en console d'abord m'a permis de distinguer un bug d'algorithme d'un bug d'affichage.</p>
+           <p><strong>Difficultés rencontrées et solutions.</strong></p>
+           <ul class="reflect-list">
+             <li><strong>Échanges réseau.</strong> Ma première version du serveur n'acceptait qu'une connexion puis s'arrêtait, et le client signalait la fin du message en fermant son côté écriture. Or l'application doit envoyer un relevé toutes les 5 secondes sans figer l'interface. Solution : l'envoi se fait dans un thread protégé par un verrou (deux envois ne se chevauchent jamais), le serveur crée un thread par client, et chaque message se termine par un saut de ligne et ne dépasse pas 64 Kio.</li>
+             <li><strong>Environnement Python.</strong> La version « embarquée » de Python, sans pip, provoquait des erreurs d'import et empêchait d'installer PyQt6. Solution : un environnement virtuel créé sur une installation complète de Python.</li>
+             <li><strong>Base de données et déploiement.</strong> Erreur 1045 (mot de passe et privilèges), fichier <code>.env</code> absent, étape de migration oubliée, et fins de ligne Windows qui cassaient le script shell sous Debian. Solution : un script de déploiement unique qui enchaîne toutes les étapes puis teste la connexion.</li>
+             <li><strong>Algorithme.</strong> Ma première version de Dijkstra (extrait 1) renvoyait une phrase d'erreur quand aucun chemin n'existait : l'appelant recevait tantôt une liste, tantôt du texte. La version finale renvoie <code>None</code>, ce qui se teste proprement. J'en retiens qu'une fonction doit garder un type de retour cohérent.</li>
+           </ul>
+           <p class="sheet-callout"><strong>Usage de l'IA, en toute transparence.</strong> Les fondations (graphe, Dijkstra, véhicules, simulation console, feux, sockets, base de données) ont été écrites par nous entre septembre et octobre. La phase finale de novembre (simplification du code, plusieurs fonctionnalités, docstrings et README) a été en grande partie réalisée par l'IA (Claude et ChatGPT) d'après nos demandes, puis relue et testée par nous. C'est déclaré dans l'${docIa}. Pour cette raison, les extraits de code ci-dessous viennent de mes commits de septembre et octobre, pas de la version finale.</p>
+           <p><strong>Ce que j'ai appris.</strong> Modéliser un problème réel sous forme de graphe et choisir l'algorithme adapté ; programmer un échange client/serveur fiable (délimitation des messages, threads, délais d'attente) ; séparer modèle, interface et réseau pour faire évoluer chaque partie sans casser les autres.</p>
+           <p><strong>Limites.</strong> L'authentification des utilisateurs, prévue dans la fiche de la SAÉ, n'est pas réalisée : le serveur n'a ni chiffrement ni authentification et doit rester sur un réseau de TP de confiance. La fonctionnalité « anticipation des zones de trafic dense » (Should) n'a pas été faite, et le déploiement complet sur une VM Debian vierge n'a pas été validé.</p>`
+        : `<p><strong>What I did and how.</strong> I worked layer by layer, validating each one before moving on: the <code>Graphes</code> class (13 September), then Dijkstra (14–15 September), then the <code>Vehicule</code> class and a <strong>console simulation</strong> on a test graph (25 September). Only then came the GUI, the traffic lights (5–6 October), and finally networking and the database (12 October). Testing the model in the console first let me tell an algorithm bug from a display bug.</p>
+           <p><strong>Difficulties and how I solved them.</strong></p>
+           <ul class="reflect-list">
+             <li><strong>Network exchanges.</strong> My first server accepted a single connection and then stopped, and the client marked the end of the message by closing its write side. But the application must send a reading every 5 seconds without freezing the interface. Fix: sending runs in a thread guarded by a lock (two sends never overlap), the server starts one thread per client, and each message ends with a newline and is capped at 64 KiB.</li>
+             <li><strong>Python environment.</strong> The “embedded” Python build, without pip, caused import errors and prevented installing PyQt6. Fix: a virtual environment created from a full Python install.</li>
+             <li><strong>Database and deployment.</strong> Error 1045 (password and privileges), missing <code>.env</code> file, a forgotten migration step, and Windows line endings breaking the shell script on Debian. Fix: a single deployment script that chains every step and then tests the connection.</li>
+             <li><strong>Algorithm.</strong> My first Dijkstra (excerpt 1) returned an error sentence when no path existed, so the caller got either a list or some text. The final version returns <code>None</code>, which is easy to test. Lesson: a function should keep a consistent return type.</li>
+           </ul>
+           <p class="sheet-callout"><strong>AI usage, stated openly.</strong> The foundations (graph, Dijkstra, vehicles, console simulation, lights, sockets, database) were written by us between September and October. The final November phase (code simplification, several features, docstrings and READMEs) was largely done by AI (Claude and ChatGPT) from our requests, then reviewed and tested by us. This is declared in the ${docIa}. That is why the code excerpts below come from my September–October commits, not from the final version.</p>
+           <p><strong>What I learned.</strong> Modelling a real problem as a graph and choosing the right algorithm; programming a reliable client/server exchange (message framing, threads, timeouts); separating model, interface and network so each part can change without breaking the others.</p>
+           <p><strong>Limits.</strong> User authentication, listed in the SAÉ sheet, was not implemented: the server has no encryption or authentication and must stay on a trusted lab network. The “anticipate dense traffic areas” feature (Should) was not done, and a full deployment on a fresh Debian VM was not validated.</p>`,
+      traces: [
+        ['commit', fr ? `${c('2163d60')} Création de la classe Graphes (13/09/2026)` : `${c('2163d60')} Graphes class created (13/09/2026)`],
+        ['commit', fr ? `${c('65cb2d1')} Finalisation de Dijkstra v2.2 et isolement des tests (14/09/2026)` : `${c('65cb2d1')} Dijkstra v2.2 finished, tests isolated (14/09/2026)`],
+        ['commit', fr ? `${c('fe41c01')} Docstring de la fonction dijkstra (15/09/2026)` : `${c('fe41c01')} Docstring for the dijkstra function (15/09/2026)`],
+        ['commit', fr ? `${c('d7f4c0d')} Classe Vehicule finalisée et simulation console fonctionnelle (25/09/2026)` : `${c('d7f4c0d')} Vehicule class finished, working console simulation (25/09/2026)`],
+        ['commit', fr ? `${c('92f2000')} Sockets : premier client/serveur TCP (12/10/2026)` : `${c('92f2000')} Sockets: first TCP client/server (12/10/2026)`],
+        ['commit', fr ? `${c('b9c50cc')} Déploiement de la base : <code>installer.sh</code>, <code>init_db.sql</code>, <code>tester_db.py</code> (12/10/2026)` : `${c('b9c50cc')} Database deployment: <code>installer.sh</code>, <code>init_db.sql</code>, <code>tester_db.py</code> (12/10/2026)`],
+        ['commit', fr ? `${c('e87a0f6')} Base de données v3 : enregistrement des six statistiques (12/10/2026)` : `${c('e87a0f6')} Database v3: storing the six statistics (12/10/2026)`],
+        ['code', fr ? 'Extraits 1 à 3 ci-dessous, copiés depuis ces commits' : 'Excerpts 1 to 3 below, copied from those commits'],
+        ['capture', fr ? 'Figures 1 et 2 ci-dessous : recette de la simulation et trajet Dijkstra' : 'Figures 1 and 2 below: simulation acceptance test and Dijkstra route'],
+        ['doc', fr ? `${docBilan} : tableau MoSCoW des fonctionnalités réalisées et difficultés techniques` : `${docBilan}: MoSCoW table of delivered features and technical difficulties`],
+      ],
+      excerpts: [code.dijkstra, code.client, code.insert],
+      figures: [figures.graphe, figures.dijkstra],
+    },
+    {
+      key: 'c1',
+      code: 'C1',
+      title: fr ? 'Administrer les réseaux et l\'Internet' : 'Administer networks and the Internet',
+      level: fr ? 'Niveau 2 : Administrer un réseau' : 'Level 2: Administer a network',
+      context: fr
+        ? `<p>Situation : <strong>organisation d'un travail technique en binôme</strong> pendant dix semaines, autour d'un dépôt Git commun que j'ai créé et administré. Le planning répartissait les rôles : à mon binôme le cahier des charges, la base MariaDB, la VM et une partie de la documentation ; à moi le dépôt, le graphe, l'interface, les algorithmes, les tests et l'intégration.</p>`
+        : `<p>Situation: <strong>organising technical work in a pair</strong> over ten weeks, around a shared Git repository that I created and administered. The schedule split the roles: my teammate had the specification, the MariaDB database, the VM and part of the documentation; I had the repository, the graph, the interface, the algorithms, testing and integration.</p>`,
+      acs: [
+        {
+          code: 'AC21.06',
+          text: 'Travailler en équipe pour développer ses compétences professionnelles',
+          en: 'Work as a team to develop professional skills',
+          why: fr
+            ? 'C\'est le seul AC de cette compétence que cible la fiche de la SAÉ 3.02. Il correspond à mon rôle d\'intégrateur : garder un dépôt propre, intégrer le travail de mon binôme et suivre un planning partagé.'
+            : 'It is the only AC of this skill targeted by the SAÉ 3.02 sheet. It matches my integrator role: keeping the repository clean, integrating my teammate’s work and following a shared schedule.',
+        },
+      ],
+      reflection: fr
+        ? `<p><strong>Ce que j'ai fait.</strong> J'ai créé le dépôt, puis ajouté un <code>.gitignore</code> pour retirer les fichiers de configuration de l'IDE qui avaient été versionnés. La plupart des commits du projet sont les miens, avec des messages datés qui rendent l'historique lisible. Le 26 octobre, mon binôme a déposé ses fichiers d'interface et de carte directement par l'interface web de GitHub : ce dépôt remplaçait d'un bloc une grande partie d'<code>interface.py</code> (1 130 lignes supprimées). Je l'ai intégré et j'ai isolé la partie carte dans le commit suivant. Pour la réécriture finale, nous avons travaillé sur une branche séparée, <code>simplification</code>, afin de garder un point de retour.</p>
+           <p><strong>Difficultés rencontrées.</strong></p>
+           <ul class="reflect-list">
+             <li><strong>Répartition prévue et réelle.</strong> Le planning confiait la base de données à mon binôme, mais l'historique Git montre que j'ai écrit les commits de déploiement de la base. Nous n'avons pas réajusté le planning en cours de route.</li>
+             <li><strong>Intégration tardive.</strong> Déposer de gros blocs de code d'un coup, sans branche ni relecture, rend les régressions difficiles à repérer et oblige à tout retester en fin de projet.</li>
+           </ul>
+           <p><strong>Ce que j'ai appris.</strong> Intégrer et tester en continu plutôt qu'en fin de projet, passer par des branches et une relecture avant de fusionner, et revoir la répartition des tâches à chaque jalon. Selon le bilan, la charge réelle (45 heures chacun) est restée conforme à la prévision.</p>`
+        : `<p><strong>What I did.</strong> I created the repository, then added a <code>.gitignore</code> to remove the IDE configuration files that had been committed. Most of the project’s commits are mine, with dated messages that keep the history readable. On 26 October my teammate uploaded the interface and map files straight through the GitHub web interface: that upload replaced a large part of <code>interface.py</code> in one go (1,130 lines deleted). I integrated it and isolated the map feature in the next commit. For the final rewrite we used a separate branch, <code>simplification</code>, to keep a way back.</p>
+           <p><strong>Difficulties.</strong></p>
+           <ul class="reflect-list">
+             <li><strong>Planned vs actual split.</strong> The schedule gave the database to my teammate, but the Git history shows I wrote the database deployment commits. We never adjusted the schedule along the way.</li>
+             <li><strong>Late integration.</strong> Uploading large blocks of code at once, without a branch or a review, makes regressions hard to spot and forces a full retest at the end.</li>
+           </ul>
+           <p><strong>What I learned.</strong> Integrate and test continuously rather than at the end, use branches and a review before merging, and revisit the task split at every milestone. According to the review, the actual workload (45 hours each) matched the estimate.</p>`,
+      traces: [
+        ['commit', fr ? `${c('817bae6')} Création du dépôt (09/09/2026)` : `${c('817bae6')} Repository created (09/09/2026)`],
+        ['commit', fr ? `${c('a23e481')} Ajout du <code>.gitignore</code> et retrait des fichiers de l'IDE (13/09/2026)` : `${c('a23e481')} <code>.gitignore</code> added, IDE files removed (13/09/2026)`],
+        ['commit', fr ? `${c('aa5133a')} Intégration du travail de mon binôme et isolement de la carte (27/10/2026)` : `${c('aa5133a')} Teammate’s work integrated, map isolated (27/10/2026)`],
+        ['commit', `${sae302Link(`${SAE302_REPO}/tree/simplification`, fr ? 'Branche <code>simplification</code>' : '<code>simplification</code> branch')} ${fr ? 'et' : 'and'} ${sae302Link(`${SAE302_REPO}/commits/main`, fr ? 'historique complet des commits' : 'full commit history')}`],
+        ['doc', fr ? `${docBilan}, page 2 « Retour sur l'organisation » et page 4 « Comparatif prévu et réel »` : `${docBilan}, page 2 “Retour sur l'organisation” and page 4 “Comparatif prévu et réel”`],
+      ],
+      excerpts: [],
+      figures: [],
+    },
+    {
+      key: 'c2',
+      code: 'C2',
+      title: fr ? 'Connecter les entreprises et les usagers' : 'Connect businesses and users',
+      level: fr ? 'Niveau 2 : Maîtriser les différentes composantes des solutions de connexion des entreprises et des usagers' : 'Level 2: Master the components of business and user connection solutions',
+      context: fr
+        ? `<p>Situation : <strong>dialogue avec le cahier des charges</strong>, qui joue ici le rôle du client. Rédigé par mon binôme, il classe onze fonctionnalités selon la méthode MoSCoW (Must, Should, Could, Won't). En fin de projet, nous avons confronté le résultat à ce document, fonctionnalité par fonctionnalité, dans le bilan.</p>`
+        : `<p>Situation: <strong>working against the specification</strong>, which plays the client’s role here. Written by my teammate, it ranks eleven features with the MoSCoW method (Must, Should, Could, Won't). At the end of the project we checked the result against it, feature by feature, in the project review.</p>`,
+      acs: [
+        {
+          code: 'AC22.05',
+          text: 'Capacité à questionner un cahier des charges RT',
+          en: 'Ability to question an R&T specification',
+          why: fr
+            ? 'C\'est l\'AC de cette compétence que cible la fiche de la SAÉ 3.02. Questionner le cahier des charges, c\'est vérifier ce qu\'il demande vraiment, repérer les écarts et décider quoi en faire.'
+            : 'It is the AC of this skill targeted by the SAÉ 3.02 sheet. Questioning the specification means checking what it really asks for, spotting the gaps and deciding what to do about them.',
+        },
+      ],
+      reflection: fr
+        ? `<p><strong>Ce que nous avons fait.</strong> Sur les onze fonctionnalités, huit sont réalisées (dont une avec extension et deux avec modification), une n'est pas réalisée (« anticipation des zones de trafic dense ») et deux sont hors périmètre (Won't). Nous avons repéré deux écarts de conformité : le connecteur de base de données, et l'architecture (interface sous Windows et serveur dans la VM, au lieu d'une application locale). Nous les avons corrigés en alignant le connecteur et en rendant l'exécution locale possible par défaut. Nous avions aussi ajouté une fonction non demandée, un fond de carte, que nous avons finalement retiré.</p>
+           <p><strong>Analyse critique.</strong> Nous avons questionné le cahier des charges trop tard : ces écarts auraient dû apparaître à chaque jalon, pas dans le bilan final. La carte a coûté du temps sans répondre à un besoin exprimé. La rédaction du cahier des charges revient à mon binôme ; l'analyse de conformité a été faite à deux dans le bilan, et j'ai réalisé le retrait de la carte.</p>
+           <p><strong>Ce que j'ai appris.</strong> Relire le cahier des charges à chaque jalon, faire valider un écart avant de le réaliser, et protéger le périmètre prévu avant d'ajouter des fonctions.</p>`
+        : `<p><strong>What we did.</strong> Of the eleven features, eight are delivered (one with an extension and two with changes), one is not (“anticipate dense traffic areas”) and two are out of scope (Won't). We found two compliance gaps: the database connector, and the architecture (interface on Windows and server in the VM, instead of a local application). We fixed them by aligning the connector and making local execution possible by default. We had also added an unrequested feature, a background map, which we eventually removed.</p>
+           <p><strong>Critical review.</strong> We questioned the specification too late: these gaps should have surfaced at every milestone, not in the final review. The map took time without meeting any stated need. Writing the specification was my teammate’s work; we did the compliance analysis together in the review, and I removed the map.</p>
+           <p><strong>What I learned.</strong> Re-read the specification at every milestone, get a deviation approved before building it, and protect the agreed scope before adding features.</p>`,
+      traces: [
+        ['doc', fr ? `${docBilan}, page 1 : tableau MoSCoW et statut de chaque fonctionnalité ; page 4 : analyse des écarts` : `${docBilan}, page 1: MoSCoW table and status of each feature; page 4: gap analysis`],
+        ['commit', fr ? `${c('ba6da13')} Corrections des feux et retrait de la cartographie (15/11/2026, réalisé avec l'IA, voir l'${docIa})` : `${c('ba6da13')} Traffic-light fixes and map removal (15/11/2026, done with AI, see the ${docIa})`],
+        ['doc', `${sae302Link(`${SAE302_REPO}#dépendances-et-limitations-connues`, fr ? 'README du dépôt, section « Dépendances et limitations connues »' : 'Repository README, “Dépendances et limitations connues” section')}`],
+      ],
+      excerpts: [],
+      figures: [],
+    },
+  ];
+
+  return {
+    tag: T.tag,
+    title: T.title,
+    lead: T.lead,
+    meta: T.meta,
+    navLabel: T.navLabel,
+    steps: T.steps,
+    whyLabel: T.why,
+    traceTypes: T.tracesTypes,
+    sheets,
+    badges: ['Python', 'PyQt6', 'Dijkstra', 'TCP', 'Threads', 'JSON', 'MariaDB', 'Debian', 'Git'],
+    images: [],
+  };
+}
+
+function renderSae302Sheets(data) {
+  const meta = data.meta
+    .map(([label, value]) => `<div><dt>${escapeHTML(label)}</dt><dd>${value}</dd></div>`)
+    .join('');
+
+  const nav = data.sheets
+    .map(sheet => `<button type="button" data-sheet-target="sheet-${sheet.key}"><strong>${escapeHTML(sheet.code)}</strong>${escapeHTML(sheet.title)}</button>`)
+    .join('');
+
+  const step = (index, body) => `
+    <div class="sheet-step">
+      <h4><span class="step-num" aria-hidden="true">${index + 1}</span>${escapeHTML(data.steps[index])}</h4>
+      ${body}
+    </div>`;
+
+  const sheets = data.sheets.map(sheet => {
+    const acs = sheet.acs.map(ac => `
+      <li class="ac-item">
+        <p class="ac-quote"><span class="ac-code">${escapeHTML(ac.code)} |</span>« ${escapeHTML(ac.text)} »${currentLang === 'en' ? `<span class="ac-quote-en" lang="en">${escapeHTML(ac.en)}</span>` : ''}</p>
+        <p><strong>${escapeHTML(data.whyLabel)}</strong> ${ac.why}</p>
+      </li>`).join('');
+
+    const traces = sheet.traces.map(([type, html]) => `
+      <li><span class="trace-type trace-type--${type}">${escapeHTML(data.traceTypes[type])}</span><span>${html}</span></li>`).join('');
+
+    const code = sheet.excerpts.map(item => `
+      <figure class="code-excerpt">
+        <pre><code class="language-python">${escapeHTML(item.code)}</code></pre>
+        <figcaption>${item.caption}</figcaption>
+      </figure>`).join('');
+
+    const figures = sheet.figures.map(fig => `
+      <figure class="trace-figure${fig.narrow ? ' trace-figure--narrow' : ''}">
+        <a href="${fig.src}" target="_blank" rel="noopener noreferrer"><img src="${fig.src}" alt="${escapeHTML(fig.alt)}" loading="lazy"></a>
+        <figcaption>${fig.caption}</figcaption>
+      </figure>`).join('');
+
+    return `
+      <section class="comp-sheet" id="sheet-${sheet.key}" aria-labelledby="sheet-${sheet.key}-title">
+        <header class="comp-sheet-header">
+          <span class="comp-code" aria-hidden="true">${escapeHTML(sheet.code)}</span>
+          <div>
+            <h3 id="sheet-${sheet.key}-title">${escapeHTML(sheet.code)} · ${escapeHTML(sheet.title)}</h3>
+            <p class="comp-level">${escapeHTML(sheet.level)}</p>
+          </div>
+        </header>
+        ${step(0, sheet.context)}
+        ${step(1, `<ul class="ac-list">${acs}</ul>`)}
+        ${step(2, sheet.reflection)}
+        ${step(3, `<ul class="trace-list">${traces}</ul>${figures}${code}`)}
+      </section>`;
+  }).join('');
+
+  return `
+    <p class="sheet-lead">${escapeHTML(data.lead)}</p>
+    <dl class="sheet-meta">${meta}</dl>
+    <nav class="sheet-nav" aria-label="${escapeHTML(data.navLabel)}">${nav}</nav>
+    ${sheets}`;
+}
+
 const projectModals = {
   fr: {
     sae101: {
@@ -960,15 +1460,7 @@ const projectModals = {
       proof: 'Sujet du projet 2.01 et capture de la topologie disponibles ci-dessous.',
       images: ['Doc/SAE%202.01/Capture%20d%27%C3%A9cran%202026-06-09%20105413.png', 'Doc/SAE%202.01/sujet-SAE2.01.pdf'],
     },
-    sae302: {
-      tag: 'SAE 3.02',
-      title: 'SAE 3.02 — Développer des applications communicantes',
-      context: 'SAE 3.02 — Développer des applications communicantes est un projet scolaire réalisé en groupe sous le nom Les_Nameks. Nous avons développé une application Windows en Python avec PyQt6 pour représenter un réseau routier, calculer les trajets des véhicules et simuler la circulation. Le graphe peut être créé et modifié avec des nœuds et des routes pondérées ; un graphe de test préconfiguré comprend 26 nœuds et sept feux. Les véhicules peuvent être créés, suivent leur itinéraire, s’arrêtent aux feux et respectent une distance de sécurité. L’interface permet de démarrer ou mettre en pause la simulation, régler la densité et consulter les statistiques en temps réel.',
-      learned: 'Le travail d’équipe a mobilisé la modélisation d’un réseau en graphe et l’algorithme de Dijkstra, qui calcule un chemin de coût minimal selon le poids des routes. La simulation s’appuie sur les timers de PyQt6 pour faire avancer les véhicules et coordonner les feux, les distances de sécurité et certaines situations de bouchon. Elle gère aussi les véhicules prioritaires : les voitures adaptent leur comportement lorsqu’un véhicule prioritaire approche. Le trajet calculé s’affiche lorsque l’on sélectionne un véhicule. Les véhicules sont représentés par des rectangles ; ceux qui sont prioritaires disposent d’un gyrophare bleu et rouge.',
-      badges: ['Python', 'PyQt6', 'Dijkstra', 'TCP sockets', 'Threads', 'MariaDB', 'Debian', 'SQL', 'Git'],
-      proof: '<p><strong>Architecture réseau.</strong> L’application Windows calcule six statistiques, puis un client Python les envoie sous forme de JSON par socket TCP. L’envoi s’effectue dans un thread pour préserver la réactivité de l’interface. Sur Debian, un serveur Python reçoit les messages et gère les connexions avec des threads ; c’est le serveur qui enregistre les données dans MariaDB. L’application Windows ne se connecte donc pas directement à la base.</p><p><strong>Indicateurs suivis.</strong> Véhicules actifs, véhicules arrivés à destination, véhicules prioritaires, temps moyen des trajets, véhicules en attente aux feux et véhicules bloqués dans les bouchons. Ils sont visibles dans l’interface et peuvent être enregistrés dans MariaDB.</p><p><strong>État du projet.</strong> Le simulateur et la communication Windows–serveur TCP–MariaDB ont été testés dans l’environnement de travail. La procédure de déploiement sur une VM Debian vierge est documentée, mais n’a pas encore été entièrement validée sur une nouvelle VM. La cartographie OpenStreetMap expérimentale est désactivée.</p>',
-      images: [],
-    },
+    sae302: buildSae302('fr'),
   },
   en: {
     sae101: {
@@ -1052,15 +1544,7 @@ const projectModals = {
       proof: 'Project 2.01 brief and topology screenshot available below.',
       images: ['Doc/SAE%202.01/Capture%20d%27%C3%A9cran%202026-06-09%20105413.png', 'Doc/SAE%202.01/sujet-SAE2.01.pdf'],
     },
-    sae302: {
-      tag: 'SAE 3.02',
-      title: 'SAE 3.02 — Developing Networked Applications',
-      context: 'SAE 3.02 — Developing Networked Applications is a group project completed under the team name Les_Nameks. We built a Windows application in Python with PyQt6 to represent a road network, calculate vehicle routes and simulate traffic. The graph can be created and edited using nodes and weighted roads; a preconfigured test graph contains 26 nodes and seven traffic lights. Vehicles can be created, follow their routes, stop at lights and keep a safe distance. The interface lets users start or pause the simulation, adjust traffic density and view live statistics.',
-      learned: 'The team modelled the road network as a graph and used Dijkstra to find the lowest-cost route based on road weights. PyQt6 timers advance vehicles and coordinate traffic lights, safety distances and some traffic-jam situations. The simulation also handles priority vehicles: regular cars adapt their behaviour when a priority vehicle approaches. Selecting a vehicle displays its calculated route. Vehicles appear as rectangles, while priority vehicles have a blue and red flashing light.',
-      badges: ['Python', 'PyQt6', 'Dijkstra', 'TCP sockets', 'Threads', 'MariaDB', 'Debian', 'SQL', 'Git'],
-      proof: '<p><strong>Network architecture.</strong> The Windows application calculates six statistics, then a Python client sends them as JSON over a TCP socket. Sending runs in a thread so the interface remains responsive. On Debian, a Python server receives the messages and handles connections with threads; the server inserts the data into MariaDB. The Windows application does not connect directly to the database.</p><p><strong>Statistics.</strong> Active vehicles, vehicles reaching their destination, priority vehicles, average journey time, vehicles waiting at traffic lights and vehicles stuck in traffic jams. They are visible in the interface and can be stored in MariaDB.</p><p><strong>Project status.</strong> The simulator and Windows–TCP server–MariaDB communication were tested in the team’s working environment. The deployment procedure for a fresh Debian VM is documented, but has not yet been fully validated on a new VM. Experimental OpenStreetMap mapping is disabled.</p>',
-      images: [],
-    },
+    sae302: buildSae302('en'),
   },
 };
 
@@ -1443,9 +1927,17 @@ function openModal(projectKey, trigger = null) {
 
   // Badges technologies
   const badgesEl = document.getElementById('modal-badges');
-  badgesEl.innerHTML = data.badges
-    .map(b => `<span class="badge badge-orange">${b}</span>`)
+  badgesEl.innerHTML = (data.badges || [])
+    .map(b => `<span class="badge badge-orange">${escapeHTML(b)}</span>`)
     .join('');
+
+  // Fiches compétences (matrice e-portfolio) : remplace la mise en page standard
+  const sheetsEl = document.getElementById('modal-sheets');
+  const infoEl = document.getElementById('modal-info');
+  const hasSheets = Array.isArray(data.sheets);
+  sheetsEl.hidden = !hasSheets;
+  infoEl.hidden = hasSheets;
+  sheetsEl.innerHTML = hasSheets ? renderSae302Sheets(data) : '';
 
   // Images / vidéos (réelles si src fourni, placeholder sinon)
   const imagesEl = document.getElementById('modal-images');
@@ -1454,6 +1946,9 @@ function openModal(projectKey, trigger = null) {
   const hasImages = images.length > 0;
   imagesEl.hidden = !hasImages;
   modalBody.classList.toggle('modal-body--single', !hasImages);
+  modalBody.classList.toggle('modal-body--sheets', hasSheets);
+  const openLabel = currentLang === 'fr' ? 'Ouvrir' : 'Open';
+  const projectTitle = escapeHTML(data.title || '');
   imagesEl.innerHTML = images.map(src => {
     if (!src) return `<div class="modal-img-placeholder">
            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
@@ -1464,8 +1959,8 @@ function openModal(projectKey, trigger = null) {
       const name = getDocumentName(src);
       return `<a class="modal-pdf-card" href="${src}" target="_blank" rel="noopener noreferrer">
         <svg class="modal-pdf-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="9" y1="13" x2="15" y2="13"/><line x1="9" y1="17" x2="15" y2="17"/></svg>
-        <span class="modal-pdf-name">${name}</span>
-        <span class="modal-pdf-btn">Voir →</span>
+        <span class="modal-pdf-name">${escapeHTML(name)}</span>
+        <span class="modal-pdf-btn">${openLabel} →</span>
       </a>`;
     }
     if (/\.xlsx?$/i.test(src)) {
@@ -1484,7 +1979,8 @@ function openModal(projectKey, trigger = null) {
         <span class="modal-pdf-btn">${currentLang === 'fr' ? 'Ouvrir' : 'Open'} →</span>
       </a>`;
     }
-    return `<a href="${src}" target="_blank" rel="noopener" class="modal-img-link"><img class="modal-img" src="${src}" alt="" loading="lazy"></a>`;
+    const altText = currentLang === 'fr' ? `Capture du projet : ${projectTitle}` : `Project screenshot: ${projectTitle}`;
+    return `<a href="${src}" target="_blank" rel="noopener" class="modal-img-link"><img class="modal-img" src="${src}" alt="${altText}" loading="lazy"></a>`;
   }).join('');
 
   // Afficher
@@ -1529,6 +2025,17 @@ function trapModalFocus(e) {
     first.focus();
   }
 }
+
+/* -- Navigation entre les fiches compétences dans la modale -- */
+document.getElementById('modal-sheets').addEventListener('click', e => {
+  const btn = e.target.closest('[data-sheet-target]');
+  if (!btn) return;
+  const target = document.getElementById(btn.dataset.sheetTarget);
+  if (!target) return;
+  target.scrollIntoView({ behavior: shouldReduceMotion() ? 'auto' : 'smooth', block: 'start' });
+  target.setAttribute('tabindex', '-1');
+  target.focus({ preventScroll: true });
+});
 
 /* -- Fermeture avec bouton X, clic fond et Échap -- */
 document.getElementById('modal-close').addEventListener('click', closeModal);
